@@ -1,0 +1,22 @@
+{
+  "_schema": {
+    "version": 2,
+    "updated_at": "2026-02-05",
+    "notes": "Personal CRM: Familie, Freunde, Kollegen. Categories: family, friend, colleague, acquaintance."
+  },
+  "people": {
+    "example_person": {
+      "display_name": "Max Mustermann",
+      "aliases": ["Max", "Maxi"],
+      "category": "friend",
+      "relation_to_daniel": "friend",
+      "links": {},
+      "birthday": {
+        "day": 15,
+        "month": 3,
+        "year": 1990
+      },
+      "notes": "Beispiel-Kontakt"
+    }
+  }
+}
